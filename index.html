@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/styles.css">
+    <title>Evento Onclick (Core)</title>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1 class="logo">Petlopedia</h1>
+            <input type="text" placeholder="Buscar mascotas">
+            <button class="cerrar">Iniciar Sesión</button>
+        </header>
+        <main class="columna-izquierda">
+            <div class="columna-principal">
+                <article class="tarjeta">
+                    <h2>Gato Atigrado</h2>
+                    <p class="tipo">sustantivo</p>
+                    <p>Plural: Gatos Atigrados</p>
+                    <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+                        labore</p>
+                    <button class="me-gusta" onclick="darMeGusta(this)"> <span class="contador">0</span>
+                        me gusta</button>
+                </article>
+                <section class="tarjeta">
+                    <h2>Golden Retriever</h2>
+                    <p class="tipo">sustantivo</p>
+                    <p>Plural: Golden Retrievers</p>
+                    <p>lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut
+                        labore</p>
+                    <button class="me-gusta" onclick="darMeGusta(this)"> <span class="contador">0</span>
+                        me gusta</button>
+                </section>
+            </div>
+        </main>
+        <aside class="columna-derecha">
+            <section class="tarjeta-derecha">
+                <p>Petlopedia está definida por TI</p>
+                <button class="agregar">Agregar Definición</button>
+            </section>
+        </aside>
+    </div>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

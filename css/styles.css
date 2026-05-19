@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.container header {
+    width: calc(100% - 40px);
+    margin: 0 20px 20px;
+}
+
+.columna-izquierda {
+    flex: 1;
+}
+
+header {
+    background-color: #a19f9f;
+    color: white;
+    padding: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: black;
+}
+
+.cerrar {
+    background-color: rgb(71, 114, 222);
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    box-shadow: 0px 1px 5px rgba(0, 0, 0, 0.40);
+
+}
+
+.tarjeta {
+    border: 1px solid black;
+    padding: 20px;
+    margin: 0 20px 20px 20px;
+}
+
+.tarjeta h2 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+}
+
+.tarjeta p {
+    margin-bottom: 6px;
+}
+
+.tipo {
+    font-style: italic;
+}
+
+.me-gusta {
+    background-color: #f5f5dc;
+    padding: 5px 12px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 4px;
+    box-shadow: 0px 1px 5px rgba(0, 0, 0, 0.40);
+}
+
+.columna-derecha {
+    width: 400px;
+    height: 70px;
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+.agregar {
+    background-color: #2e7d32;
+    color: white;
+    padding: 10px 20px;
+    width: 110%;
+    cursor: pointer;
+    font-size: 1rem;
+    box-shadow: 0px 1px 5px rgba(0, 0, 0, 0.40);
+    margin-top: 10px;
+}
+
+input {
+    width: 50%;
+    padding: 5px;
+}
